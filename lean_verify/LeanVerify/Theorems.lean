@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms dragon_hoard_treasury_reentrancy_blocked
+#print axioms dragon_hoard_treasury_underpaid_rejected
+#print axioms dragon_hoard_treasury_zero_owner_rejected
+#print axioms dragon_hoard_treasury_mint_preserves_cap
+#print axioms dragon_hoard_treasury_mint_conserves_supply_diff
+end LeanVerify
